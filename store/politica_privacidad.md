@@ -26,7 +26,7 @@ Lo que está en el almacenamiento privado se borra al desinstalar la app o al bo
 No incluye publicidad, análisis, seguimiento ni compras. No pide permisos de ubicación, contactos, fotos, micrófono ni cámara. Solo accede a los archivos que eliges o que le envías desde otra aplicación.
 
 ## 5. Menores
-Dimorfo es una herramienta técnica para personas de 13 años o más. No recoge datos de nadie.
+Dimorfo es una herramienta técnica pensada para adultos (18 años o más). La app no recoge datos de nadie.
 
 ## 6. Tus derechos
 No tenemos datos tuyos que consultar, corregir o borrar. Para cualquier duda escribe a plegasense@gmail.com. También puedes dirigirte a la Agencia Española de Protección de Datos (www.aepd.es).
@@ -64,7 +64,7 @@ What is in private storage is deleted when you uninstall the app or clear its da
 No advertising, analytics, tracking or purchases. No location, contacts, photos, microphone or camera permissions. It only accesses the files you choose or send to it from another app.
 
 ## 5. Children
-Dimorfo is a technical tool for people aged 13 or over. It collects data from no one.
+Dimorfo is a technical tool intended for adults (18 or over). The app collects data from no one.
 
 ## 6. Your rights
 We hold no data of yours to access, correct or delete. For any question write to plegasense@gmail.com. You can also contact the Spanish Data Protection Agency (www.aepd.es).
